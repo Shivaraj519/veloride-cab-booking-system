@@ -1,0 +1,2 @@
+ALTER TABLE bookings MODIFY COLUMN pickup_address VARCHAR(500) NOT NULL;
+ALTER TABLE bookings MODIFY COLUMN destination_address VARCHAR(500) NOT NULL;

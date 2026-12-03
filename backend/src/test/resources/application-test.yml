@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:veloride_test;MODE=MySQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+veloride:
+  jwt:
+    secret: veloride-test-secret-key-must-be-at-least-32-characters-long
+    expiration-ms: 3600000
+  location:
+    min-update-interval-ms: 0
+    stale-threshold-seconds: 25

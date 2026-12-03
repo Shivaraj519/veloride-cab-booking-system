@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #F5F0E6;
+    color: #242321;
+    font-family: 'DM Sans', 'Inter', system-ui, sans-serif;
+  }
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-md bg-[#E87532] px-5 py-2.5 text-sm font-semibold text-[#FFFDF8] transition-colors hover:bg-[#C65D35] focus:outline-none focus:ring-2 focus:ring-[#E87532] focus:ring-offset-2 focus:ring-offset-[#F5F0E6] active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-md border border-[#E5DDD1] bg-[#FFFDF8] px-5 py-2.5 text-sm font-semibold text-[#242321] transition-colors hover:border-[#C65D35] hover:bg-[#F5F0E6] focus:outline-none focus:ring-2 focus:ring-[#E87532] focus:ring-offset-2 focus:ring-offset-[#F5F0E6] active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.input-field {
+  @apply w-full rounded-md border border-[#E5DDD1] bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#242321] placeholder:text-[#77716A] focus:border-[#E87532] focus:outline-none focus:ring-1 focus:ring-[#E87532];
+}
+
+.card-surface {
+  @apply rounded-lg border border-[#E5DDD1] bg-[#FFFDF8];
+}
